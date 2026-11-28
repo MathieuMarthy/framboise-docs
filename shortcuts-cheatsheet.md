@@ -18,6 +18,7 @@
 | `SUPER + E` | File manager (`thunar`) |
 | `CTRL + ALT + V` | Audio mixer settings (`pwvucontrol`) |
 | `SUPER + B` | Toggle hardware battery charge limit (**80% ↔ 100%**) |
+| `SUPER + Space` | Toggle keyboard layout (**FR AZERTY ↔ US QWERTY**) |
 | `SUPER + H` / `SUPER + F1` | **This floating cheatsheet** (open / close toggle) |
 
 ### 🎛️ Caelestia UI Controls
